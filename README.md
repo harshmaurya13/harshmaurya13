@@ -8,10 +8,9 @@
 
 ## GitHub Profile Summary:
 
-![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=pntu007&theme=github_dark)
-
-![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=pntu007&theme=github_dark)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=pntu007&layout=compact&theme=github_dark)
+![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=harshmaurya13&theme=github_dark)
+![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=harshmaurya13&theme=github_dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=harshmaurya13&layout=compact&theme=github_dark)
 
 ## 💻 Tech Stack:
 ![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
